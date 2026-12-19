@@ -1,0 +1,47 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+!exampale.env
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+# Visual Studio & VS Code
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+
+# .NET / NuGet / Publish
+[Rr]elease[Hh]ealthCheck*/
+bm-RG*/
+[Aa]pp_Data/
+publish/
+*.publish.xml
+*.pubxml
+*.nupkg
+*.snk
+*.pfx
+*.publishsettings
+project.lock.json
+project.fragment.json
+artifacts/
+
+# OS & temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.bak
+*.cache
+*.swp

@@ -14,7 +14,8 @@ namespace Asus.Models.PowerSupplies
         public decimal Price { get; set; }
         public int Quantity { get; set; }
 
-        public int Wattage { get; set; }                 
+        public int Wattage { get; set; }
+        public EnumIsStock.HaveStock Stock { get; set; }
         public EnumPowerSupplies.PsuEfficiency Efficiency { get; set; }    
         public EnumPowerSupplies.PsuModularity Modularity { get; set; }
         public int CategoryId { get; set; }

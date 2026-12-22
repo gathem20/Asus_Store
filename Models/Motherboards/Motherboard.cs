@@ -16,7 +16,8 @@ namespace Asus.Models.Motherboards
 
         public string Socket { get; set; } 
         public string Chipset { get; set; }  
-        public string MemoryType { get; set; }  
+        public string MemoryType { get; set; }
+        public EnumIsStock.HaveStock Stock { get; set; }
         public EnumMotherBoardFormFactor.MotherboardFormFactor FormFactor { get; set; }
 
         public int CategoryId { get; set; }
